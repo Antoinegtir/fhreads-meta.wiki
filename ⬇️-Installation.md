@@ -1,4 +1,4 @@
-# Welcome to the BeReal wiki!
+# Welcome to the instagram-threads wiki!
 
 ---
 
